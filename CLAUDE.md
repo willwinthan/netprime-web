@@ -2,9 +2,10 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
-Netprime LMS: a serverless learning-management system that runs entirely on Cloudflare. It is a pnpm workspace with two packages:
+Netprime LMS: a serverless learning-management system that runs entirely on Cloudflare. It is a pnpm workspace with these packages:
 - `backend/`: a Hono 4 API on Cloudflare Workers, using D1 (SQLite), R2, KV and Workers AI
 - `frontend-admin/`: a React 18 + Vite 5 SPA served by its own Worker
+- `schedule/`: a stand-alone teaching-schedule Worker + its own D1 (vanilla JS UI, personal-link login) that temporarily replaces the instructors' Google Sheet until it is merged into the main web. See `schedule/README.md`; tests run with `pnpm run test:schedule`
 
 The docs in `docs/` are in Thai. User-facing strings, error messages and many code comments are Thai too, so keep new ones consistent with that.
 

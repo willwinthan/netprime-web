@@ -55,3 +55,7 @@ Thumbs.db
 .vscode/*
 !.vscode/extensions.json
 .claude/settings.local.json
+
+# schedule/: real deploy config holds account and D1 IDs; the template is wrangler.example.jsonc
+schedule/wrangler.jsonc
+schedule/.admin-link.local

@@ -1,0 +1,19 @@
+{
+  "name": "schedule",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "dev": "wrangler dev --config wrangler.local.jsonc --local --ip 127.0.0.1 --port 8790",
+    "db:setup:local": "wrangler d1 migrations apply netprime-schedule-local --config wrangler.local.jsonc --local",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "hono": "^4.4.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20240529.0",
+    "typescript": "^5.4.5",
+    "wrangler": "^4.98.0"
+  }
+}
